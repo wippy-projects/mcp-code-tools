@@ -1,0 +1,9 @@
+organization: butschster
+module: code-tools
+description: MCP tools for Tree-sitter code analysis — parse, query, extract symbols and diagnose syntax errors
+license: MIT
+keywords:
+  - mcp
+  - treesitter
+  - code-analysis
+  - tools
